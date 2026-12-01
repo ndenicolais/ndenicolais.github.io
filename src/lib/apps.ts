@@ -271,15 +271,15 @@ export const taskendaApp: AppPage = {
     en: "Calendar, tasks and notes in one place",
   },
   description: {
-    it: "Taskenda raccoglie eventi del calendario, task e note, sincronizzati sul tuo account e disponibili su ogni dispositivo. Aggiunge promemoria, eventi ricorrenti, compleanni e onomastici, sottotask, liste di controllo, note vocali, etichette, condivisione di note, task ed eventi con altri utenti, widget per la schermata Home, backup ed esportazione in PDF, in italiano e in inglese, con tema chiaro e scuro.",
-    en: "Taskenda brings together calendar events, tasks and notes, synced to your account and available on every device. It adds reminders, recurring events, birthdays and name days, subtasks, checklists, voice notes, labels, sharing of notes, tasks and events with other users, Home screen widgets, backups and export to PDF, in Italian and English, with a light and a dark theme.",
+    it: "Taskenda raccoglie eventi del calendario, task e note, sincronizzati sul tuo account e disponibili su ogni dispositivo. I contenuti sono cifrati end-to-end, protetti da una passkey. Aggiunge promemoria, eventi ricorrenti, modelli di evento, calendari importati, compleanni e onomastici, sottotask, liste di controllo, note vocali, etichette, condivisione di note, task ed eventi con altri utenti, widget per la schermata Home, backup ed esportazione in PDF, in italiano e in inglese, con tema chiaro e scuro.",
+    en: "Taskenda brings together calendar events, tasks and notes, synced to your account and available on every device. Your content is end-to-end encrypted, protected by a passkey. It adds reminders, recurring events, event templates, imported calendars, birthdays and name days, subtasks, checklists, voice notes, labels, sharing of notes, tasks and events with other users, Home screen widgets, backups and export to PDF, in Italian and English, with a light and a dark theme.",
   },
   features: [
     {
       title: { it: "Calendario", en: "Calendar" },
       text: {
-        it: "Viste giorno, settimana, mese e anno, eventi ricorrenti, compleanni, onomastici, festività e il luogo degli eventi.",
-        en: "Day, week, month and year views, recurring events, birthdays, name days, holidays and event locations.",
+        it: "Viste giorno, settimana, mese e anno, eventi ricorrenti, modelli di evento personalizzabili, calendari ICS importati, compleanni, onomastici, festività e il luogo degli eventi.",
+        en: "Day, week, month and year views, recurring events, customizable event templates, imported ICS calendars, birthdays, name days, holidays and event locations.",
       },
     },
     {
@@ -292,15 +292,15 @@ export const taskendaApp: AppPage = {
     {
       title: { it: "Note", en: "Notes" },
       text: {
-        it: "Testo formattato, liste di controllo e note vocali, con font e colori propri e condivisione con altri utenti.",
-        en: "Formatted text, checklists and voice notes, each with its own font and colours, shareable with other users.",
+        it: "Testo formattato mentre scrivi, senza simboli da imparare, liste di controllo e note vocali, con font e colori propri e condivisione con altri utenti.",
+        en: "Text formatted as you type, with no symbols to learn, checklists and voice notes, each with its own font and colours, shareable with other users.",
       },
     },
     {
-      title: { it: "Sincronizzazione e backup", en: "Sync and backup" },
+      title: { it: "Sincronizzazione, cifratura e backup", en: "Sync, encryption and backup" },
       text: {
-        it: "Dati e preferenze sul tuo account, promemoria, widget per la schermata Home, backup ed esportazione in PDF, TXT, JSON, CSV, HTML e ICS.",
-        en: "Data and preferences on your account, reminders, Home screen widgets, backups and export to PDF, TXT, JSON, CSV, HTML and ICS.",
+        it: "Dati e preferenze sul tuo account, cifrati end-to-end con una passkey, promemoria, widget per la schermata Home, backup ed esportazione in PDF, TXT, JSON, CSV, HTML e ICS.",
+        en: "Data and preferences on your account, end-to-end encrypted with a passkey, reminders, Home screen widgets, backups and export to PDF, TXT, JSON, CSV, HTML and ICS.",
       },
     },
   ],
