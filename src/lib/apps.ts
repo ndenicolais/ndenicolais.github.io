@@ -62,7 +62,7 @@ export const shoxApp: AppPage = {
     en: "Your digital shoe wardrobe",
   },
   description: {
-    it: "Shox è il tuo guardaroba di scarpe digitale: fotografa ogni paio, annota marca, taglia, colori e stagione e trova subito quello che cerchi. Il nome unisce “Shoes” e “Box”, la scatola che contiene tutta la tua collezione.",
+    it: "Shox è il tuo guardaroba di scarpe digitale: fotografa ogni paio, annota marca, taglia, colori e stagione e ritrova subito quello che cerchi. Il nome unisce «Shoes» e «Box», la scatola che contiene tutta la tua collezione.",
     en: "Shox is your digital shoe wardrobe: photograph every pair, note brand, size, colors and season, and find what you are looking for right away. The name blends “Shoes” and “Box”, the box that holds your whole collection.",
   },
   features: [
@@ -90,32 +90,37 @@ export const shoxApp: AppPage = {
     {
       title: { it: "Conserva", en: "Keep" },
       text: {
-        it: "Backup e ripristino della collezione, foto comprese, in un file ZIP.",
-        en: "Back up and restore your collection, photos included, as a ZIP file.",
+        it: "Backup della collezione e delle foto in un unico file, e ripristino.",
+        en: "Back up your collection and its photos in a single file and restore it.",
       },
     },
   ],
   platform: {
-    it: "Android 7.0+ (64-bit), con Google Play services. Accesso con Google o email.",
-    en: "Android 7.0+ (64-bit), with Google Play services. Sign in with Google or email.",
+    it: "Android 7.0+ (64-bit, arm64), con Google Play services e una connessione Internet. Accesso con un account Google o con email e password. Distribuita come APK su GitHub Releases, non sul Play Store.",
+    en: "Android 7.0+ (64-bit, arm64), with Google Play services and an internet connection. Sign in with a Google account or with email and password. Distributed as an APK on GitHub Releases, not on the Play Store.",
   },
   privacyNotice: {
-    it: "Se accedi con Google, Shox riceve il nome, l'indirizzo email e la foto del profilo del tuo account Google. Servono solo per l'accesso e per mantenere la tua collezione sincronizzata sul tuo account; non vengono mai condivisi, venduti o usati per pubblicità. Informativa privacy completa:",
-    en: "When you sign in with Google, Shox receives your Google account name, email address and profile photo. They are used only to sign you in and to keep your collection synced to your account; they are never shared, sold or used for advertising. See the full privacy policy:",
+    it: "Se accedi con Google, Shox riceve il nome, l'indirizzo email e la foto del profilo del tuo account Google. Servono solo per l'accesso e per mostrare il tuo profilo; non vengono mai condivisi, venduti o usati per pubblicità. Informativa privacy completa:",
+    en: "When you sign in with Google, Shox receives your Google account name, email address and profile photo. They are used only to sign you in and to show your profile; they are never shared, sold or used for advertising. See the full privacy policy:",
   },
   screenshots: [
-    { src: "/images/shox/home.png", caption: { it: "La tua collezione", en: "Your collection" } },
-    { src: "/images/shox/details.png", caption: { it: "Dettagli scarpa", en: "Shoe details" } },
-    { src: "/images/shox/form.png", caption: { it: "Aggiungi scarpa", en: "Add a shoe" } },
+    { src: "/images/shox/home.png", caption: { it: "Collezione", en: "Collection" } },
+    { src: "/images/shox/details.png", caption: { it: "Dettagli", en: "Details" } },
+    { src: "/images/shox/form.png", caption: { it: "Aggiungi scarpa", en: "Add shoe" } },
     { src: "/images/shox/database.png", caption: { it: "Statistiche", en: "Statistics" } },
-    { src: "/images/shox/dashboard.png", caption: { it: "Impostazioni", en: "Settings" } },
+    { src: "/images/shox/dashboard.png", caption: { it: "Dashboard", en: "Dashboard" } },
   ],
-  links: [{ label: { it: "Scheda app", en: "App sheet (Italian)" }, href: "/shox/scheda/Shox_scheda.pdf" }],
+  links: [
+    {
+      label: { it: "Scheda app", en: "App sheet" },
+      href: { it: "/shox/scheda/Shox_scheda.pdf", en: "/shox/sheet/Shox_sheet.pdf" },
+    },
+  ],
   downloadUrl: "https://github.com/ndenicolais/Shox/releases/latest",
   sourceUrl: "https://github.com/ndenicolais/Shox",
   privacyUrl: `${siteUrl}/shox/privacy/`,
   contactEmail,
-  credits: { it: "© 2026 Nicola De Nicolais — Licenza MIT", en: "© 2026 Nicola De Nicolais — MIT License" },
+  credits: { it: "© 2024–2026 Nicola De Nicolais — Licenza MIT", en: "© 2024–2026 Nicola De Nicolais — MIT License" },
 };
 
 export const qrationApp: AppPage = {
