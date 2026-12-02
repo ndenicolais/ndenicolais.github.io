@@ -29,6 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
     {
+      url: "https://ndenicolais.github.io/shox/sheet/",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.5,
+    },
+    {
       url: "https://ndenicolais.github.io/qration/",
       lastModified: new Date(),
       changeFrequency: "monthly",
