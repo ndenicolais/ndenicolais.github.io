@@ -34,7 +34,7 @@ Also hosts the public homepage and privacy policy of my published apps.
 | 🗂️ **Projects** | Projects filterable by category (Flutter, Kotlin, React) |
 | 📄 **CV** | Downloadable PDF CV from the Contact section |
 | 🖱️ **Interactive background** | Custom cursor and particle field, respecting `prefers-reduced-motion` |
-| ✉️ **Contact form** | Messages sent through EmailJS, with a `mailto:` fallback |
+| ✉️ **Contact form** | Messages sent through EmailJS, with a `mailto:` fallback and a link to the site's [privacy policy](https://ndenicolais.github.io/privacy/) |
 | 🔍 **SEO** | Sitemap, robots.txt and a dynamically generated Open Graph image |
 | 📱 **App pages** | Homepage and privacy policy for each published app |
 
@@ -73,6 +73,7 @@ Each published app has a public homepage and privacy policy on this domain, used
 ```
 src/
 ├── app/                       # App Router pages, metadata, sitemap, robots, global styles
+│   ├── privacy/               # Privacy policy of the site itself
 │   ├── shox/                  # Shox homepage + privacy policy
 │   ├── qration/               # QRation homepage + privacy policy
 │   ├── fivelink/              # Fivelink homepage + privacy policy

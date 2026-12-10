@@ -145,6 +145,15 @@ export default function Contact() {
             <Send size={16} />
             {sending ? ui.contact.sending[lang] : ui.contact.send[lang]}
           </button>
+          <p className="text-xs leading-relaxed text-text-3">
+            {ui.contact.privacyNote[lang]}{" "}
+            <a
+              href={`/privacy/#${lang === "it" ? "italiano" : "english"}`}
+              className="text-accent underline-offset-4 hover:underline"
+            >
+              {ui.contact.privacyLink[lang]}
+            </a>
+          </p>
         </motion.form>
       </div>
     </section>

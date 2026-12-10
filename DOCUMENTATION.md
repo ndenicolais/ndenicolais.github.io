@@ -10,7 +10,7 @@ Technical reference for the portfolio website. Requirements and setup are in the
 - `src/lib/data.ts`: centralized portfolio content, projects, skills, experience, education, and hobbies.
 - `src/lib/apps.ts`: content of the app pages (`AppPage` entries) and their shared UI labels.
 - `src/lib/markdown.ts` + `src/components/MarkdownContent.tsx`: minimal Markdown parser/renderer for static legal pages.
-- `src/content/`: Markdown sources read at build time (`<slug>-privacy.md`).
+- `src/content/`: Markdown sources read at build time (`<slug>-privacy.md`, plus `myportfolio-privacy.md` for the site itself).
 - `public/`: static images, logo, and icons.
 
 The favicon, Apple icon and Open Graph image come from `public/logo.png` (referenced in `src/app/layout.tsx`) and `src/app/opengraph-image.tsx`. Do not add `src/app/favicon.ico`: Next.js would use it instead of the custom logo.
@@ -53,6 +53,8 @@ Use `npm run lint` for ESLint checks and `npm run build` to verify the static pr
 ## Contact form
 
 `src/components/Contact.tsx` sends messages with EmailJS (Gmail service, "Contact Us" template using `{{name}}`, `{{email}}` and `{{message}}`). The keys are read at build time from `NEXT_PUBLIC_EMAILJS_SERVICE_ID`, `NEXT_PUBLIC_EMAILJS_TEMPLATE_ID` and `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY`: locally from `.env.local` (see `.env.local.example`), in CI from the repository secrets (Settings → Secrets and variables → Actions → Repository secrets, not environment secrets, because only the `build` job reads them). Without the keys the build drops the EmailJS code and the form opens a `mailto:` link instead.
+
+A short note under the form says what is sent and through which provider, and links to the site's own privacy policy at `/privacy/` (`src/app/privacy/page.tsx`, source `src/content/myportfolio-privacy.md`, Italian and English). It covers the contact form (EmailJS, Gmail), the theme and language kept in `localStorage`, and GitHub Pages hosting: update it when the form, its providers, the stored preferences or the hosting change.
 
 ## Deployment
 

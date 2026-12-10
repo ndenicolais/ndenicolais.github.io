@@ -439,6 +439,11 @@ export const ui = {
     sending: { it: "Invio in corso…", en: "Sending…" },
     success: { it: "Messaggio inviato! Ti risponderò presto.", en: "Message sent! I'll get back to you soon." },
     error: { it: "Qualcosa è andato storto, riprova.", en: "Something went wrong, please try again." },
+    privacyNote: {
+      it: "Nome, email e messaggio vengono inviati tramite EmailJS e usati solo per risponderti.",
+      en: "Your name, email and message are sent through EmailJS and used only to reply to you.",
+    },
+    privacyLink: { it: "Informativa privacy", en: "Privacy policy" },
   },
   footer: {
     rights: { it: "Tutti i diritti riservati.", en: "All rights reserved." },
